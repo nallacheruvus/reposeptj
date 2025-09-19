@@ -1,0 +1,77 @@
+import getCars from "./data";
+import React from "react";
+
+let arr = ['Physics', 'Nuclear Physics', 'Geo Physics', 'Chemical Kinetics', 'Quantum Electrodynamics'];
+
+
+function App() {
+  return (
+    <>
+      {/* <h1>Welcome to React Everyone react is fun</h1>
+        <ul>
+        {
+            arr.map(n => <li>{ n.toUpperCase()}</li>)
+        }
+      </ul>
+      <select>
+        {
+          arr.map(n => <option>{ n}</option>)
+        }
+      </select>
+      <br/><br/>
+      <table border="1">
+        <thead>
+          <tr><th>Name</th><th>Brand</th></tr>
+        </thead><tbody>
+        {
+          getCars().map(n => <tr><td>{n.name}</td><td>{ n.brand}</td></tr>)
+        }
+        </tbody>
+      </table> */}
+      <AComp />
+      <BComp />
+      <CComp />
+      <DComp />
+      <EComp />
+    </>
+  )
+}
+
+
+
+class AComp extends React.Component{
+  render() {
+    return <>
+      <h1>First Class Component!</h1>
+    </>
+  }
+}
+
+const BComp = class extends React.Component{
+  render() {
+    return <>
+      <h2>Anonymous syntax class Component</h2>
+    </>
+  }
+}
+
+function CComp(props) {
+  return <>
+    <h3>First functional component</h3>
+  </>
+}
+
+const DComp = function (props) {
+  return <>
+    <h4>Second functional Component</h4>
+  </>
+}
+
+const EComp = (props) => {
+  return <>
+    <h5>Third functional component</h5>
+  </>
+}
+
+
+export default App
